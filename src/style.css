@@ -1,0 +1,42 @@
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Dancing Script', Avenir, Helvetica, Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+
+  color-scheme: light dark;
+  color: #242424;
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+@media (min-width: 30rem) {
+  #app {
+    padding: 2rem 4rem;
+  }
+}
